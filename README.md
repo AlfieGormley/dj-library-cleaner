@@ -59,3 +59,6 @@ cleaner.py:
     5 - Relocates these unused files into a quarantine folder on the user's Desktop
 
     Centralising this logic in a single function maintains a clear separation between data parsing, analysis, and file operations, providing a simple and maintainable execution flow.
+
+<img width="1142" height="1048" alt="Screenshot 2026-01-03 at 21 20 21" src="https://github.com/user-attachments/assets/a3a16cd5-6163-4717-9b8f-70a7d0f03c1e" />
+
